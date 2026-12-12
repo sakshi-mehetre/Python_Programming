@@ -1,0 +1,1 @@
+print(__name__)        #it is used to check the name of file
